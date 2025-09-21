@@ -1,0 +1,12 @@
+<div>
+    <h2>{{titulo}}</h2>
+    <p>Hola {{nombre}}</p>
+    <button [disabled]="deshabilitar" (click)="clickSaludar()">Botón</button>
+    <input type="text" (input)="eventoInput($event)" placeholder="Escribe aquí">
+    <hr>
+    <br>
+    <p>{{inputMessage}}</p>
+    <label for="">Ingrese su nombre</label>
+    <input type="text" id="" [(ngModel)]="inputNombre" />
+    <p>{{inputNombre}}</p>
+</div>
